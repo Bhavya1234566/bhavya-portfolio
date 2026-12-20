@@ -9,7 +9,7 @@ Personal portfolio of Bhavya Mittal, Junior Frontend Developer (React.js), based
 HTML5, CSS3 and JavaScript. Fully responsive.
 
 ## Run locally
-Open `Bhavya.html` in a browser. No build step is required.
+Open `index.html` in a browser. No build step is required.
 
 ## Featured projects
 - E-Commerce Web Application (React.js, Python, MySQL): https://github.com/Bhavya1234566/MittalEnterprise
