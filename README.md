@@ -1,21 +1,20 @@
-# Bhavya Mittal Portfolio
+# Bhavya Mittal - Portfolio
 
-Personal portfolio website showcasing my skills, projects, internships, and experience.
+Personal portfolio of Bhavya Mittal, Junior Frontend Developer (React.js), based in India and open to full-time remote roles.
 
-Built with:
-- HTML
-- CSS
-- JavaScript
-- AI-assisted development using Claude
+## Sections
+- About, experience timeline, featured projects, technical skills, education and contact
 
-Features:
-✔ Responsive Design
-✔ Work Experience Timeline
-✔ Featured Projects
-✔ Technical Skills Section
-✔ Contact Information
+## Built with
+HTML5, CSS3 and JavaScript. Fully responsive.
 
-About:
-This portfolio was designed and customized by me with AI assistance from Claude.
+## Run locally
+Open `Bhavya.html` in a browser. No build step is required.
 
-Live Demo: your-link
+## Featured projects
+- E-Commerce Web Application (React.js, Python, MySQL): https://github.com/Bhavya1234566/MittalEnterprise
+- Marketing Agency Website (HTML5, CSS3, Bootstrap 4, JavaScript)
+- College Management System (Java, MySQL, JDBC)
+
+## Contact
+bhavyamittal2307@gmail.com | https://www.linkedin.com/in/bhavya-mittal-frontend/

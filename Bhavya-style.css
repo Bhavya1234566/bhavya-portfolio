@@ -935,3 +935,10 @@ section {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Skill tag lists */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
